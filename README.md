@@ -3,7 +3,7 @@
 Local desktop runtime and **Rust** quantization planner for **Qwen4-35B-A3B-Cyber**—security-tuned **Qwen4-35B-A3B** sparse Mixture-of-Experts weights (`35B` total MoE + `20B` engram/n-gram lookup tables, `~3B` active parameters per token, `1M` Gated DeltaNet context) built for offline AppSec code review and SecOps triage.
 
 <p align="center">
-<img width="238" height="233" alt="images1" src="https://github.com/user-attachments/assets/6c1bbabc-23b5-41a2-9a72-c3759ec76a83" /><img width="601" height="552" alt="images2" src="https://github.com/user-attachments/assets/60485f47-8b4e-4056-9705-75845835846a" />
+<img width="200" height="200" alt="images1" src="https://github.com/user-attachments/assets/6c1bbabc-23b5-41a2-9a72-c3759ec76a83" /><img width="200" height="200" alt="images2" src="https://github.com/user-attachments/assets/60485f47-8b4e-4056-9705-75845835846a" />
 
 <img width="1428" height="796" alt="images3" src="https://github.com/user-attachments/assets/f860ce06-a4aa-4685-b7db-bc4e8e7e3578" />
 <img width="437" height="296" alt="images4" src="https://github.com/user-attachments/assets/2cdbca7d-5181-41e4-ba60-eddcfbda81c4" />
